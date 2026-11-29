@@ -1,2 +1,49 @@
-# Data-Analytics-Portfolio
-Portfolio of Data Analytics, SQL, Power BI and AI Projects
+# Data Analytics & AI Portfolio
+
+Welcome to my portfolio! This repository showcases my hands-on projects and practical experience in SQL, Power BI, Data Analytics, and AI application development.
+
+## Skills
+
+- **SQL:** MySQL, Joins, Subqueries, Aggregate Functions
+- **Power BI:** Interactive Dashboards, Data Visualization, Power Query
+- **Data Analytics:** Data Cleaning, Data Transformation, Data Analysis
+- **Programming:** Python
+- **AI Application Development:** FastAPI, React, LangGraph
+
+## 1. SQL Projects
+
+### College Joins
+- Practiced SQL joins and relational database queries using a college database.
+- **Technologies:** MySQL
+- **Project Files:** [College Joins SQL Queries](SQL-Projects/College-Joins/)
+
+### E-commerce Training
+- Practiced SQL queries and database operations using an e-commerce database.
+- **Technologies:** MySQL
+- **Project Files:** [E-commerce SQL Queries](SQL-Projects/Ecommerce-Training/)
+
+## 2. Power BI Projects
+
+### Car Sales Analysis Dashboard
+- Developed an interactive dashboard to analyze vehicle sales data.
+- Performed data cleaning, transformation, KPI creation, and visualization.
+- **Technologies:** Power BI, Power Query
+- **GitHub Repository:** https://github.com/Anuradha7259/Car-Sales-Analysis-Dashboard
+
+### E-Commerce Sales & Logistics Analytics Dashboard
+- Developed a dashboard to analyze e-commerce sales and logistics performance.
+- Worked on data transformation, data modeling, and business performance metrics.
+- **Technologies:** Power BI, Power Query
+- **GitHub Repository:** https://github.com/Anuradha7259/Global-ecommerce-powerbi-dashboard
+
+## 3. AI Project
+
+### AI Chatbot & Document Generation Platform
+- Developed an AI-powered application for document analysis, chatbot interactions, and document generation.
+- Implemented application workflows using LangGraph.
+- **Technologies:** Python, FastAPI, React, LangGraph
+- **GitHub Repository:** https://github.com/Anuradha7259/docgen-chatbot
+
+## Contact
+
+**GitHub Profile:** https://github.com/Anuradha7259
