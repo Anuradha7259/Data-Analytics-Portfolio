@@ -15,12 +15,12 @@ Welcome to my portfolio! This repository showcases my hands-on projects and prac
 ### College Joins
 - Practiced SQL joins and relational database queries using a college database.
 - **Technologies:** MySQL
-- **Project Files:** [College Joins SQL Queries](SQL-Projects/College-Joins/)
+- **Project Files:** [College Joins SQL Queries](https://github.com/Anuradha7259/Data-Analytics-Portfolio/tree/main/SQL-Projects/College-Joins)
 
 ### E-commerce Training
 - Practiced SQL queries and database operations using an e-commerce database.
 - **Technologies:** MySQL
-- **Project Files:** [E-commerce SQL Queries](SQL-Projects/Ecommerce-Training/)
+- **Project Files:** [E-commerce SQL Queries](https://github.com/Anuradha7259/Data-Analytics-Portfolio/tree/main/SQL-Projects/Ecommerce-Training)
 
 ## 2. Power BI Projects
 
