@@ -44,6 +44,14 @@ Welcome to my portfolio! This repository showcases my hands-on projects and prac
 - **Technologies:** Python, FastAPI, React, LangGraph
 - **GitHub Repository:** https://github.com/Anuradha7259/docgen-chatbot
 
+## 4. Python & SQL Analytics Project
+
+### Employee Payroll Management System
+- Designed an 8-table normalized MySQL database and a modular, menu-driven Python application to automate employee CRUD operations, daily attendance tracking, monthly bonuses and deductions, salary calculations (HRA, DA, PF, Tax, leave deductions), atomic salary revision logging, and executive SQL reporting.
+- **Technologies:** Python, MySQL, SQL Analytics (`GROUP BY`, `CASE WHEN`, `JOIN`), `mysql-connector-python`
+- **GitHub Repository:** https://github.com
+
+
 ## Contact
 
 **GitHub Profile:** https://github.com/Anuradha7259
