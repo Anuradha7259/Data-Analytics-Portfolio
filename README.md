@@ -24,6 +24,13 @@ Welcome to my portfolio! This repository showcases my hands-on projects and prac
 
 ## 2. Power BI Projects
 
+### Retail and E-Commerce Business Intelligence System (Data Analytics Project)
+
+- Built an end-to-end Business Intelligence and Data Analytics system analyzing **1.06M+ international retail transactions** (`£16.29M` net revenue, `45K` orders) using Power Query ETL, a single-direction Star Schema (`FactSales`, `DimDate`, `DimProduct`, `DimCustomer`), and 20 custom DAX measures across a 5-page interactive dashboard.
+- **Technologies:** Power BI, Power Query (M), DAX, Star Schema Data Modeling
+- **GitHub Repository:** https://github.com/Anuradha7259/Retail-Ecommerce-PowerBI-Dashboard
+
+
 ### Car Sales Analysis Dashboard
 - Developed an interactive dashboard to analyze vehicle sales data.
 - Performed data cleaning, transformation, KPI creation, and visualization.
